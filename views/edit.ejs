@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div class="main edit-main">
+        <a href="/"><i class="ri-arrow-left-double-line"></i>Go back to Home</a>
+
+        <form action="/changename" method="post" class="edit-form">
+            <input class="input-title edit-input-title" type="text" name="previousname" placeholder="Previous name"
+                value="<%= fileName %>">
+            <input class="input-title edit-input-title" type="text" name="newname" placeholder="New name">
+            <input class="input-btn" type="submit" value="Change Name">
+        </form>
+    </div>
+</body>
+
+</html>
